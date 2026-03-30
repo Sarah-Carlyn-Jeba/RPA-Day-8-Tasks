@@ -1,0 +1,201 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="try_catch_selector_not_found" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="try_catch_selector_not_found_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>System.Activities.Runtime.Collections</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Reflection.MetadataLoadContext</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="try_catch_selector_not_found" sap:VirtualizedContainerService.HintSize="631,1464" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <Sequence sap:VirtualizedContainerService.HintSize="522,1441" sap2010:WorkflowViewState.IdRef="Sequence_2">
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+      <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Chrome Google" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="488,1358" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" ScopeGuid="84727c9d-49e1-46be-90b9-333684de2dd0" Version="V2">
+        <uix:NApplicationCard.Body>
+          <ActivityAction x:TypeArguments="x:Object">
+            <ActivityAction.Argument>
+              <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+            </ActivityAction.Argument>
+            <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="486,1164" sap2010:WorkflowViewState.IdRef="Sequence_3">
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+              <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Type Into 'TEXTAREA APjFqb(1)'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,246" sap2010:WorkflowViewState.IdRef="NTypeInto_1" InteractionMode="SameAsCard" ScopeIdentifier="84727c9d-49e1-46be-90b9-333684de2dd0" Text="Uipath studio" Version="V5">
+                <uix:NTypeInto.Target>
+                  <uix:TargetAnchorable BrowserURL="google.com" ContentHash="rGLi55pQG0mkzFnq01tZ_A" DesignTimeRectangle="391, 384, 441, 50" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='APjFqb' tag='TEXTAREA' /&gt;" Guid="0647fb91-4991-4855-a04c-e11ecdcea54b" InformativeScreenshot="ef8870e582bc683c0bcc88ecf5bebbdd.jpg" Reference="0CqgPkD9zU64Y3oLGYTU7g/OcosdLYxq0GHtbcWBrw-3A" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                </uix:NTypeInto.Target>
+                <uix:NTypeInto.VerifyOptions>
+                  <uix:VerifyExecutionTypeIntoOptions Mode="Appears">
+                    <uix:VerifyExecutionTypeIntoOptions.Retry>
+                      <InArgument x:TypeArguments="x:Boolean" />
+                    </uix:VerifyExecutionTypeIntoOptions.Retry>
+                    <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                      <InArgument x:TypeArguments="x:Double" />
+                    </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                  </uix:VerifyExecutionTypeIntoOptions>
+                </uix:NTypeInto.VerifyOptions>
+              </uix:NTypeInto>
+              <TryCatch DisplayName="Try Catch" sap:VirtualizedContainerService.HintSize="452,858" sap2010:WorkflowViewState.IdRef="TryCatch_1">
+                <TryCatch.Try>
+                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'TEXTAREA APjFqb'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="450,162" sap2010:WorkflowViewState.IdRef="NClick_1" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="84727c9d-49e1-46be-90b9-333684de2dd0" Version="V5">
+                    <uix:NClick.Target>
+                      <uix:TargetAnchorable BrowserURL="google.com" ContentHash="FkBK0z77Ok6DuL7kb5UJVw" DesignTimeRectangle="398, 384, 442, 50" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='APjFqb' tag='TEXTAREA' /&gt;" Guid="4c8d4062-c0d1-48cb-8277-8d3e7b70ef0f" InformativeScreenshot="9bc801fceb8a2007948025df7c78927b.jpg" Reference="0CqgPkD9zU64Y3oLGYTU7g/rTA6b4kaBkupBdA-A3WNfQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                    </uix:NClick.Target>
+                  </uix:NClick>
+                </TryCatch.Try>
+                <TryCatch.Catches>
+                  <Catch x:TypeArguments="ui:SelectorNotFoundException" sap2010:WorkflowViewState.IdRef="Catch`1_1">
+                    <ActivityAction x:TypeArguments="ui:SelectorNotFoundException">
+                      <ActivityAction.Argument>
+                        <DelegateInArgument x:TypeArguments="ui:SelectorNotFoundException" Name="exception" />
+                      </ActivityAction.Argument>
+                      <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="450,341" sap2010:WorkflowViewState.IdRef="Sequence_5">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                        <ui:SendHotkey ClickBeforeTyping="{x:Null}" DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DelayMS="{x:Null}" EmptyField="{x:Null}" SendWindowMessages="{x:Null}" Activate="True" DisplayName="Send Hotkey" sap:VirtualizedContainerService.HintSize="416,167" sap2010:WorkflowViewState.IdRef="SendHotkey_1" Key="enter" KeyModifiers="None" SpecialKey="True">
+                          <ui:SendHotkey.Target>
+                            <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Selector="{x:Null}" Id="1447c8c8-b68a-4c56-bac8-1d0946bdb0e7">
+                              <ui:Target.TimeoutMS>
+                                <InArgument x:TypeArguments="x:Int32" />
+                              </ui:Target.TimeoutMS>
+                              <ui:Target.WaitForReady>
+                                <InArgument x:TypeArguments="ui:WaitForReady" />
+                              </ui:Target.WaitForReady>
+                            </ui:Target>
+                          </ui:SendHotkey.Target>
+                        </ui:SendHotkey>
+                        <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:00" DisplayName="Message Box" sap:VirtualizedContainerService.HintSize="416,114" sap2010:WorkflowViewState.IdRef="MessageBox_2" Text="[&quot;Selector Not found exception handled&quot;]" />
+                      </Sequence>
+                    </ActivityAction>
+                  </Catch>
+                </TryCatch.Catches>
+                <TryCatch.Finally>
+                  <Sequence DisplayName="Finally" sap:VirtualizedContainerService.HintSize="450,174" sap2010:WorkflowViewState.IdRef="Sequence_4">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:00" DisplayName="Message Box" sap:VirtualizedContainerService.HintSize="416,114" sap2010:WorkflowViewState.IdRef="MessageBox_1" Text="[&quot;Reached finally block&quot;]" />
+                  </Sequence>
+                </TryCatch.Finally>
+              </TryCatch>
+            </Sequence>
+          </ActivityAction>
+        </uix:NApplicationCard.Body>
+        <uix:NApplicationCard.OCREngine>
+          <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+            <ActivityFunc.Argument>
+              <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+            </ActivityFunc.Argument>
+          </ActivityFunc>
+        </uix:NApplicationCard.OCREngine>
+        <uix:NApplicationCard.TargetApp>
+          <uix:TargetApp Area="-8, -8, 1382, 736" BrowserType="Chrome" ContentHash="E4C_Halk1kKRWNgxzySFew" IconBase64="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" InformativeScreenshot="df18a5f8fe4ef8f9b661f846c410ed26.jpg" Reference="0CqgPkD9zU64Y3oLGYTU7g/fNLnvrwXNUCJiFh_LhukFg" Selector="&lt;html app='chrome.exe' title='Google' /&gt;" Url="https://www.google.com/?zx=1774799188764&amp;no_sw_cr=1" Version="V2" />
+        </uix:NApplicationCard.TargetApp>
+      </uix:NApplicationCard>
+    </Sequence>
+  </Sequence>
+</Activity>
